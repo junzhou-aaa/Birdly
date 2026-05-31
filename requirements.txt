@@ -1,0 +1,15 @@
+# UI Framework
+chainlit>=1.1.0
+
+# LLM & Data Parsing
+openai>=1.12.0
+pydantic>=2.0.0
+
+# Environment Variables
+python-dotenv>=1.0.0
+
+# API Requests (for Artportalen)
+requests>=2.31.0
+
+# Audio Analysis Core
+birdnet-analyzer>=1.1.0
