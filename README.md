@@ -54,7 +54,8 @@ cd birdly
 ### 2. Configure the Virtual Environment
 ```bash
 python3 -m venv .venv
-source .venv/bin/activate  # On Windows use: .venv\\Scripts\\activate
+source .venv/bin/activate.fish 
+# On Mac use: source .venv/bin/activate  # On Windows use: .venv\\Scripts\\activate
 ```
 
 ### 3. Install all the required dependencies:
